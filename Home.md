@@ -1,0 +1,2 @@
+Welcome to the BlackDiamond-SC-Inc. wiki!
+BDSCI TOKEN was created by Jacque DeGraff Founder/President of BlackDiamond SC Inc & forked From ChainLink’s LINK TOKEN, making BDSCI TOKENS the little brother Oracle of Decentralization providing [BDSCI TOKEN On Etherscan](https://etherscan.io/address/0xde5b6b84b3825d5697df15fab070f9fd0f7df3a6#code)tamper-proof inputs, outputs, and computations to support advanced smart contracts on any blockchain.
